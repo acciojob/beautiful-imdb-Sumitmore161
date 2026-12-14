@@ -1,2 +1,46 @@
 
 /* Your CSS Code here. */
+body {
+    margin: 0;
+    padding: 30px 20px;
+    background: linear-gradient(to bottom, #0f0f0f, #1f2937);
+    min-height: 100vh;
+    box-sizing: border-box;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.title {
+    color: #f5c518;
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+
+.info {
+    color: #bbbbbb;
+}
+
+.moviePic {
+    height: 450px;
+    width: 300px;
+    opacity: 0.9;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+    transition: opacity 0.3s, transform 0.3s;
+}
+
+.moviePic:hover {
+    opacity: 1;
+    transform: scale(1.04);
+}
+
+.movieDetail {
+    position: relative;
+    top: 20px;
+    width: 60%;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.6;
+}
